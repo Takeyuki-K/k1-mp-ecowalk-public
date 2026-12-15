@@ -124,6 +124,7 @@ Policies: `k1_mp_gait56/runs/final/walk.pt`, `k1_mp_gait56/runs/final/run.pt`.
 | `k1_compare/` | same-condition power comparison with the ROBOTIS public policy |
 | `ai_sapiens/` | K1 model (ROBOTIS, Apache-2.0) + K1 with MP joints |
 | `k1_mp*/` | earlier stages (v1 – v5.5), see [history/README.md](history/README.md) |
+| `k1_balance_jump/` | balance policy F13 (push recovery via catch steps) and jump / step-jump policies, work in progress (right-side pushes still < 90 % at some speeds); documentation in Japanese: [k1_balance_jump/README.md](k1_balance_jump/README.md) |
 | `history/` | development history README (English / Japanese) |
 | `media/` | videos and GIFs |
 

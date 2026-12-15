@@ -1,0 +1,72 @@
+{
+ "joints": [
+  "left_hip_pitch_joint",
+  "left_hip_roll_joint",
+  "left_hip_yaw_joint",
+  "left_knee_joint",
+  "left_ankle_pitch_joint",
+  "left_ankle_roll_joint",
+  "right_hip_pitch_joint",
+  "right_hip_roll_joint",
+  "right_hip_yaw_joint",
+  "right_knee_joint",
+  "right_ankle_pitch_joint",
+  "right_ankle_roll_joint"
+ ],
+ "applied_peak": [
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  0.0,
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  0.0
+ ],
+ "demand_peak": [
+  178.24,
+  227.34,
+  113.52,
+  544.6,
+  101.86,
+  0.0,
+  255.39,
+  225.75,
+  126.52,
+  363.67,
+  86.42,
+  0.0
+ ],
+ "maker_lim": [
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  30.0,
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  72.6,
+  30.0
+ ],
+ "over": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ]
+}

@@ -1,0 +1,6 @@
+mb1_D1.0         success 32/32 fell 0 foul 0 dist_td 0.998 rear_err -7mm landBW 5.83 tau/maker_max 1.000 qd/lim_max 1.24
+mb1_D1.1         success 32/32 fell 0 foul 0 dist_td 1.059 rear_err -46mm landBW 4.89 tau/maker_max 1.000 qd/lim_max 1.28
+md2_H030_D070    success 32/32 fell 0 foul 0 dist_td 0.692 rear_err -8mm landBW 12.87 tau/maker_max 1.000 qd/lim_max 1.37
+md2_H040_D070    success 32/32 fell 0 foul 0 dist_td 0.682 rear_err -18mm landBW 11.61 tau/maker_max 1.000 qd/lim_max 1.31
+mu1_H020_D070    success 32/32 fell 0 foul 0 dist_td 0.653 rear_err -47mm landBW 7.35 tau/maker_max 1.000 qd/lim_max 1.19
+mu1_H030_D050    success 27/32 fell 5 foul 5 dist_td 0.370 rear_err -130mm landBW 2.51 tau/maker_max 1.000 qd/lim_max 1.14

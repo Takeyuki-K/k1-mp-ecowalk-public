@@ -1,0 +1,4 @@
+# run outputs
+balance/code/stage13/res/
+**/__pycache__/
+*.pyc
