@@ -1,0 +1,26 @@
+{
+ "0.8": {
+  "dv": 0.8,
+  "survived": 115,
+  "by_dir": {
+   "front": 30,
+   "back": 32,
+   "left": 29,
+   "right": 24
+  },
+  "stepping_last1s": 0.10852173913043478,
+  "l14_cnt": 10
+ },
+ "1.0": {
+  "dv": 1.0,
+  "survived": 120,
+  "by_dir": {
+   "front": 30,
+   "back": 31,
+   "left": 31,
+   "right": 28
+  },
+  "stepping_last1s": 0.11966666666666667,
+  "l14_cnt": 19
+ }
+}

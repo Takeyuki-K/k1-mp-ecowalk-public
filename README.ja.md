@@ -122,7 +122,7 @@ cd ../k1_compare && python3 compare3.py robotis && python3 compare3.py eco && py
 | `k1_compare/` | ROBOTIS 公開ポリシーとの同一条件での電力比較 |
 | `ai_sapiens/` | K1 モデル（ROBOTIS、Apache-2.0）と MP 関節付き K1 |
 | `k1_mp*/` | 以前の段階（v1〜v5.5）。[history/README.ja.md](history/README.ja.md) を参照 |
-| `k1_balance_jump/` | **バランス方策 F13（押されても倒れない）とジャンプ・段差ジャンプ方策**。結果表・未達の課題・動かし方は [k1_balance_jump/README.md](k1_balance_jump/README.md)（右押し 0.8〜1.4 m/s の一部がまだ 90% 未満の途中経過） |
+| `k1_balance_jump/` | **バランス方策 F14S（押されても倒れない。旧 F13 は履歴として記載）とジャンプ・段差ジャンプ方策**。結果表・未達の課題・動かし方は [k1_balance_jump/README.md](k1_balance_jump/README.md)（右押しは全速度で 90% 超、左 0.6 m/s が 82.8% で残る途中経過） |
 | `history/` | 開発履歴の README（英語・日本語） |
 | `media/` | 動画と GIF |
 
