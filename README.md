@@ -125,6 +125,7 @@ Policies: `k1_mp_gait56/runs/final/walk.pt`, `k1_mp_gait56/runs/final/run.pt`.
 | `ai_sapiens/` | K1 model (ROBOTIS, Apache-2.0) + K1 with MP joints |
 | `k1_mp*/` | earlier stages (v1 – v5.5), see [history/README.md](history/README.md) |
 | `k1_balance_jump/` | balance policy F14S (push recovery via catch steps; earlier F13 kept as history) and jump / step-jump policies, work in progress (left pushes at 0.6 m/s still 82.8 %); documentation in Japanese: [k1_balance_jump/README.md](k1_balance_jump/README.md) |
+| `k1_terrain_heightscan/` | stairs and rough-terrain walking, Stage 2 (ROBOTIS AI Sapiens K1; 17x7 height scan + safe-landing-area map for the 18.8x9.2 cm sole, transferred from F1): 524/540 (97.0 %) completed vs 503/540 in Stage 1, flat 0.7 m/s pelvis roll sway 5.26 deg -> 0.91 deg, feet fully on the tread: stairs up 46.1 % -> 91.1 %, stairs down 54.9 % -> 97.0 %, no torque-limit violations. Flat 0.7 m/s measured speed is a bit slow (0.657 m/s); terrain comes from simulator ground truth, so real-robot use needs elevation maps from sensors. Documentation in Japanese: [k1_terrain_heightscan/README.md](k1_terrain_heightscan/README.md) |
 | `history/` | development history README (English / Japanese) |
 | `media/` | videos and GIFs |
 

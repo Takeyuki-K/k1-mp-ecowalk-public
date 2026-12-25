@@ -1,0 +1,11 @@
+[resume/load-s2] Loaded 319-dim Stage 2 checkpoint: ../runs/s2_v3/it0900.pt
+[resume/load-s2] Loaded 319-dim Stage 2 checkpoint: ../runs/s2_v3/it0900.pt
+STAND: steps=0 knee=0.475 drift=1.2cm P=14.0W over=0
+FLAT 0.7: surv=True vx=0.657 roll=0.91° pitch=0.49°(m=-0.6°) clr=10.8cm(p95=15.7) da=0.85
+  rough       : 89/90  9 9 9 9 9 8 9 9 9 9 | roll=0.99° in_tread=  n/a 
+  slope_up    : 89/90  9 9 9 9 9 9 9 9 8 9 | roll=1.30° in_tread=  n/a 
+  slope_down  : 89/90  8 9 9 9 9 9 9 9 9 9 | roll=1.48° in_tread=  n/a 
+  stairs_up   : 85/90  9 9 9 9 9 9 6 8 9 8 | roll=2.27° in_tread= 91.1%
+  stairs_down : 86/90  9 8 8 9 9 9 8 9 9 8 | roll=4.01° in_tread= 97.0%
+  discrete    : 86/90  9 9 9 9 9 8 8 8 8 9 | roll=1.51° in_tread= 89.2%
+TOTAL: 524/540 (97.0%)  TORQUE_OVER=0

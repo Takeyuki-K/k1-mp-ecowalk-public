@@ -123,6 +123,7 @@ cd ../k1_compare && python3 compare3.py robotis && python3 compare3.py eco && py
 | `ai_sapiens/` | K1 モデル（ROBOTIS、Apache-2.0）と MP 関節付き K1 |
 | `k1_mp*/` | 以前の段階（v1〜v5.5）。[history/README.ja.md](history/README.ja.md) を参照 |
 | `k1_balance_jump/` | **バランス方策 F14S（押されても倒れない。旧 F13 は履歴として記載）とジャンプ・段差ジャンプ方策**。結果表・未達の課題・動かし方は [k1_balance_jump/README.md](k1_balance_jump/README.md)（右押しは全速度で 90% 超、左 0.6 m/s が 82.8% で残る途中経過） |
+| `k1_terrain_heightscan/` | **階段・不整地歩行 Stage 2**（ROBOTIS AI Sapiens K1、17×7 の高さスキャン＋足裏 18.8×9.2 cm の安全着地エリアマップ、F1 からの転移学習）。統一 540 試行で 524/540（97.0%、Stage 1 は 503/540）、平地 0.7 m/s の腰ロール揺れ 5.26° → 0.91°、階段の段内収まり率は登り 46.1% → 91.1%・降り 54.9% → 97.0%、トルク上限超過 0。平地 0.7 m/s の実測速度は 0.657 m/s とやや遅く、地形はシミュレーションの真値を読んでいる（実機にはセンサーからの標高マップ推定が別途必要）。詳細は [k1_terrain_heightscan/README.md](k1_terrain_heightscan/README.md) |
 | `history/` | 開発履歴の README（英語・日本語） |
 | `media/` | 動画と GIF |
 

@@ -1,0 +1,6 @@
+results/repro/
+**/__pycache__/
+*.pyc
+*.mp4
+frames/
+runs/

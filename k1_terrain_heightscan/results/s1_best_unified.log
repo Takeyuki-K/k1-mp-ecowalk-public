@@ -1,0 +1,11 @@
+[resume/load] Loaded 158-dim terrain checkpoint: ../runs/s1_v2/best_it0600.pt
+[resume/load] Loaded 158-dim terrain checkpoint: ../runs/s1_v2/best_it0600.pt
+STAND: steps=0 knee=0.472 drift=2.5cm P=16.2W over=0
+FLAT 0.7: surv=True vx=0.723 roll=5.26° pitch=1.20°(m=-3.7°) clr=13.0cm(p95=19.4) da=0.80
+  rough       : 88/90  9 9 7 9 9 9 9 9 9 9 | roll=5.53° in_tread=  n/a 
+  slope_up    : 90/90  9 9 9 9 9 9 9 9 9 9 | roll=5.29° in_tread=  n/a 
+  slope_down  : 89/90  9 9 8 9 9 9 9 9 9 9 | roll=6.20° in_tread=  n/a 
+  stairs_up   : 85/90  9 9 9 9 9 9 8 7 9 7 | roll=6.07° in_tread= 46.1%
+  stairs_down : 66/90  9 9 9 9 9 6 7 5 3 0 | roll=10.90° in_tread= 54.9%
+  discrete    : 85/90  9 9 9 9 9 8 8 8 9 7 | roll=6.12° in_tread= 81.3%
+TOTAL: 503/540 (93.1%)  TORQUE_OVER=0
